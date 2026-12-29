@@ -51,6 +51,12 @@
   footer h2{font-size:17px;margin:0 0 8px}
   #all{min-height:200px}
   .hint{font-size:13px;color:var(--muted);margin:8px 0 0}
+  .pill.grp{background:#eef0ea;color:#4a5140;border:1px solid #dfe2d6;font-weight:600}
+  .linkbox{display:none}
+  .sched{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0 4px}
+  .sched th,.sched td{border:1px solid var(--line);padding:6px 8px;text-align:right}
+  .sched th{background:var(--accent-soft);color:#15503a;font-weight:700}
+  .sched td.d{font-weight:700;color:var(--accent);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -66,19 +72,29 @@
 <div class="wrap">
 <header>
   <h1>بوستات جروبات فيسبوك</h1>
-  <p class="sub">٢٤ بوست جاهز للنسخ ، دفعتين ، أربع جروبات</p>
+  <p class="sub">٢٤ بوست للنسخ اليدوي · ٤ جروبات · ٦ لكل جروب</p>
   <div class="howto">
-    <p><b>إيه اللي في الصفحة:</b> دفعتين، كل دفعة فيها ٣ بوستات لكل جروب من الأربعة (علوم ومعارف، الآثار، غموض الأرض، الإنجليزية). يعني ٦ بوستات لكل جروب.</p>
-    <p><b>إزاي تستخدمها:</b> افتح الجروب، دوس «اكتب منشور»، انزل للبوست اللي عايزه، دوس «انسخ النص»، ارجع والصق. لو البوست فيه فيديو، ارفق الفيديو بنفس الاسم المكتوب وحط اللينك في آخر سطر.</p>
-    <p><b>ملاحظة على جروب الآثار:</b> بوستاته نصية بالكامل، بدون أي ميديا وبدون لينك، لأن الجروب ده بيمنع أي محتوى AI.</p>
+    <p><b>إيه اللي في الصفحة:</b> ٢٤ بوست جاهز، ٦ لكل جروب من أربعة: علوم ومعارف، الآثار في حضارة أجدادنا، غموض الأرض، تعليم الإنجليزية للمبتدئين. كل كارت فيه اسم الجروب، اليوم، النص، والفيديو بلينكه.</p>
+    <p><b>إزاي تنشر:</b> افتح الجروب من تطبيق فيسبوك على موبايلك، دوس «اكتب منشور»، ارجع هنا، دوس «انسخ النص»، الصق، وبعدها ارفق الفيديو باللينك اللي في الكارت. جروب الآثار مالوش لينك ولا ميديا: نص بس.</p>
+    <p><b>النشر يدوي بالكامل.</b> مفيش أي أتمتة على حسابك: جروبات فيسبوك مبقاش فيها API للنشر من ٢٠٢٤، وأي تشغيل آلي بيتحسب على حسابك الشخصي.</p>
   </div>
+  <table class="sched">
+    <tr><th>اليوم</th><th>الجروبات</th><th>البوست</th></tr>
+    <tr><td class="d">يوم ١</td><td>الأربعة</td><td>بوست ١ من كل جروب (دفعة ٢)</td></tr>
+    <tr><td class="d">يوم ٢</td><td>الأربعة</td><td>بوست ٢ من كل جروب (دفعة ٢)</td></tr>
+    <tr><td class="d">يوم ٣</td><td>الأربعة</td><td>بوست ٣ من كل جروب (دفعة ٢)</td></tr>
+    <tr><td class="d">يوم ٤</td><td>الأربعة</td><td>بوست ١ من كل جروب (دفعة ٣)</td></tr>
+    <tr><td class="d">يوم ٥</td><td>الأربعة</td><td>بوست ٢ من كل جروب (دفعة ٣)</td></tr>
+    <tr><td class="d">يوم ٦</td><td>الأربعة</td><td>بوست ٣ من كل جروب (دفعة ٣)</td></tr>
+  </table>
+  <p class="hint">كل يوم: ٤ بوستات، واحد في كل جروب. يعني مفيش جروب بياخد أكتر من بوست في اليوم.</p>
   <nav>
     <a href="#b2">دفعة ٢</a>
     <a href="#b3">دفعة ٣</a>
   </nav>
 </header>
 <section class="batch" id="b2"><h2>دفعة ٢</h2><p class="bnote">الأولى اللي نزلت بعد الصفحة الأساسية.</p><div class="grp"><h3>علوم ومعارف</h3><p class="gmeta">٥٤ ألف عضو ، حوالي ٢٧ بوست في اليوم</p><p class="gnote">دفعة ٢. نفس قواعد الدفعة الأولى: سؤال في الآخر، صفر هاشتاج، مفيش كلام اشتراك.</p><article class="card">
-    <div class="cardtop"><span class="pill">بوست ١</span><span class="tag">ليه صوابعنا بتتجعد في المية؟ مش لأن الجلد بيشرب مية</span></div>
+    <div class="cardtop"><span class="pill">بوست ١ · يوم 1</span><span class="pill grp">علوم ومعارف</span><span class="tag">ليه صوابعنا بتتجعد في المية؟ مش لأن الجلد بيشرب مية</span></div>
     <textarea id="b1_t0" readonly rows="3" onclick="this.select()">سؤال بيتبص له على إنه تفصيلة: ليه صوابعك بتتجعد في المية؟
 
 الجلد مش بيشرب مية. التجاعيد دي رد فعل عصبي: الأعصاب بتضيّق الأوعية تحت الجلد، والجلد بينكمش على حجم أصغر، فتطلع الخطوط. ولو عصب صباع اتأذى، الصباع ده مش بيتجعد.
@@ -87,9 +103,9 @@
 
 سؤال: إيه الحكايات التانية اللي بتحصل في جسمك من غير ما تحس؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">ليه صوابعنا بتتجعد في المية؟ مش لأن الجلد بيشرب مية</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/wwqypI6mYmA</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b1_t0',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b1_l0',this)">انسخ اللينك</button></div>
+    <textarea id="b1_l0" class="linkbox" readonly>https://www.youtube.com/shorts/wwqypI6mYmA</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b1_t0',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b1_l0',this)">انسخ اللينك</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٢</span><span class="tag">أقدم كمبيوتر في العالم كان في البحر</span></div>
+    <div class="cardtop"><span class="pill">بوست ٢ · يوم 2</span><span class="pill grp">علوم ومعارف</span><span class="tag">أقدم كمبيوتر في العالم كان في البحر</span></div>
     <textarea id="b1_t1" readonly rows="3" onclick="this.select()">فيه جهاز كمبيوتر عمره أكتر من ٢٠٠٠ سنة، ولقيوه في قاع البحر.
 
 اسمه آلية أنتيكيثيرا. غواصين لقوه في حطام سفينة قريب من جزيرة أنتيكيثيرا سنة ١٩٠١، وجواه تروس برونزية. الجهاز كان بيحسب مواقع الشمس والقمر والكسوف.
@@ -98,9 +114,9 @@
 
 إيه أقدم حاجة اكتشفتها وطلعت أذكى من اللي كنت متوقعه؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">أقدم كمبيوتر في العالم كان في البحر</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/p1IuzXFHyAw</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b1_t1',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b1_l1',this)">انسخ اللينك</button></div>
+    <textarea id="b1_l1" class="linkbox" readonly>https://www.youtube.com/shorts/p1IuzXFHyAw</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b1_t1',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b1_l1',this)">انسخ اللينك</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٣</span><span class="tag">ليه الساعة ٦٠ دقيقة و٦٠ ثانية؟ الرقم جاي من بابل مش من الساعات</span></div>
+    <div class="cardtop"><span class="pill">بوست ٣ · يوم 3</span><span class="pill grp">علوم ومعارف</span><span class="tag">ليه الساعة ٦٠ دقيقة و٦٠ ثانية؟ الرقم جاي من بابل مش من الساعات</span></div>
     <textarea id="b1_t2" readonly rows="3" onclick="this.select()">رقم بنستخدمه كل يوم ومحدش بيسأل عنه: ليه الساعة ٦٠ دقيقة؟
 
 الحكاية مش من الساعات، الحكاية من بابل. البابليين كانوا بيعدّوا بالنظام الستيني، لأن ٦٠ بتنقسم على ٢ و٣ و٤ و٥ و٦ و١٠ و١٢ و١٥ و٢٠ و٣٠ من غير كسور. ولما الفلكيين احتاجوا يقسّموا الدايرة، خدوا النظام ده.
@@ -109,9 +125,9 @@
 
 طيب لو الأرقام دي كانت اتختارت على ١٠، إيه اللي كان هيتغير في حياتنا؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">ليه الساعة ٦٠ دقيقة و٦٠ ثانية؟ الرقم جاي من بابل مش من الساعات</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/6ZkO37wc8E4</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b1_t2',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b1_l2',this)">انسخ اللينك</button></div>
+    <textarea id="b1_l2" class="linkbox" readonly>https://www.youtube.com/shorts/6ZkO37wc8E4</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b1_t2',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b1_l2',this)">انسخ اللينك</button></div>
   </article></div><div class="grp"><h3>الآثار في حضارة أجدادنا</h3><p class="gmeta">٥١١ ألف عضو</p><p class="gnote">نفس قرار الدفعة الأولى: مفيش ميديا ومفيش لينك في الجروب ده. نص بس، ومعلومات متحققة من مصادر مستقلة.</p><article class="card">
-    <div class="cardtop"><span class="pill">بوست ١</span><span class="tag">نصي، بدون ميديا</span></div>
+    <div class="cardtop"><span class="pill">بوست ١ · يوم 1</span><span class="pill grp">الآثار في حضارة أجدادنا</span><span class="tag">نصي، بدون ميديا</span></div>
     <textarea id="b2_t0" readonly rows="3" onclick="this.select()">فيه مسلة في مصر لسه في مكانها الأصلي، ومحدش شالها.
 
 المسلة غير المكتملة في محاجر أسوان، وطولها لو اكتملت كان هيبقى حوالي ٤٢ متر. اتقطعت من الصخر من تلات جهات، وبعدين ظهر شرخ في الحجر فاتسابت مكانها.
@@ -122,7 +138,7 @@
     <div class="meta"><div class="metarow"><span class="k">الميديا</span><span class="v">مفيش. بوست نصي بالكامل.</span></div></div>
     <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b2_t0',this)">انسخ النص</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٢</span><span class="tag">نصي، بدون ميديا</span></div>
+    <div class="cardtop"><span class="pill">بوست ٢ · يوم 2</span><span class="pill grp">الآثار في حضارة أجدادنا</span><span class="tag">نصي، بدون ميديا</span></div>
     <textarea id="b2_t1" readonly rows="3" onclick="this.select()">حجر واحد فتح لنا ٣٠٠٠ سنة مقفولة.
 
 حجر رشيد لقيه جنود فرنسيين في مصر سنة ١٧٩٩، وعليه نفس النص مكتوب بتلات خطوط: هيروغليفي، وديموطيقي، ويوناني. اليوناني كان مقروء، فبقى المفتاح.
@@ -133,7 +149,7 @@
     <div class="meta"><div class="metarow"><span class="k">الميديا</span><span class="v">مفيش. بوست نصي بالكامل.</span></div></div>
     <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b2_t1',this)">انسخ النص</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٣</span><span class="tag">نصي، بدون ميديا</span></div>
+    <div class="cardtop"><span class="pill">بوست ٣ · يوم 3</span><span class="pill grp">الآثار في حضارة أجدادنا</span><span class="tag">نصي، بدون ميديا</span></div>
     <textarea id="b2_t2" readonly rows="3" onclick="this.select()">التحنيط مش كان سحر، كان كيمياء بطيئة.
 
 المصريين كانوا بيشيلوا الأعضاء الداخلية ما عدا القلب، وبعدين يغطوا الجسم بالملح النطرون حوالي ٤٠ يوم عشان ينشف. بعدها بيدهنوا بالراتنج ويلفّوا في الكتان.
@@ -144,7 +160,7 @@
     <div class="meta"><div class="metarow"><span class="k">الميديا</span><span class="v">مفيش. بوست نصي بالكامل.</span></div></div>
     <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b2_t2',this)">انسخ النص</button></div>
   </article></div><div class="grp"><h3>غموض الأرض</h3><p class="gmeta">٦٧ ألف عضو ، حوالي ٥٣ بوست في اليوم</p><p class="gnote">جروب سريع، البوست بيغرق. انشره وقت ما تكون فاضي ترد على الكومنتات أول ساعة.</p><article class="card">
-    <div class="cardtop"><span class="pill">بوست ١</span><span class="tag">مخطوطة فوينيتش (2/5): الحروف والكلمات اللي محدش قدر يفهمها</span></div>
+    <div class="cardtop"><span class="pill">بوست ١ · يوم 1</span><span class="pill grp">غموض الأرض</span><span class="tag">مخطوطة فوينيتش (2/5): الحروف والكلمات اللي محدش قدر يفهمها</span></div>
     <textarea id="b3_t0" readonly rows="3" onclick="this.select()">في المخطوطة اللي محدش عارف يقراها، المشكلة مش في اللغة بس، المشكلة في الحروف نفسها.
 
 حروف مخطوطة فوينيتش شكلها ٢٠ أو ٣٠ رمز، مش موجودين في أي أبجدية معروفة. والنص مكتوب من الشمال لليمين، ومقسوم لكلمات بمسافات، وله قواعد إحصائية بتخلي معظم الباحثين يستبعدوا إنه كلام عشوائي.
@@ -153,9 +169,9 @@
 
 لو كان عندك نص مستحيل القراية، هتبدأ من الحروف ولا من الرسومات؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">مخطوطة فوينيتش (2/5): الحروف والكلمات اللي محدش قدر يفهمها</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/watch?v=DdIzUGm1wt0</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b3_t0',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b3_l0',this)">انسخ اللينك</button></div>
+    <textarea id="b3_l0" class="linkbox" readonly>https://www.youtube.com/watch?v=DdIzUGm1wt0</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b3_t0',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b3_l0',this)">انسخ اللينك</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٢</span><span class="tag">الزلزال بيبدأ من نقطة صغيرة</span></div>
+    <div class="cardtop"><span class="pill">بوست ٢ · يوم 2</span><span class="pill grp">غموض الأرض</span><span class="tag">الزلزال بيبدأ من نقطة صغيرة</span></div>
     <textarea id="b3_t1" readonly rows="3" onclick="this.select()">الأرض لما بتتحرك، مش بتتحرك من كل حتة. بتبدأ من نقطة.
 
 النقطة دي اسمها البؤرة، وعمقها هو اللي بيفرق: زلزال عمقه ٥ كيلومتر غير زلزال عمقه ٥٠٠. والطاقة بتطلع منها على شكل موجات، واللي بيوصلك منها هو اللي بيحدد قوة الهزة اللي حسيت بيها.
@@ -164,9 +180,9 @@
 
 إيه أغرب حاجة حسيت بيها في هزة أرضية؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">الزلزال بيبدأ من نقطة صغيرة</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/wratzu7yroA</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b3_t1',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b3_l1',this)">انسخ اللينك</button></div>
+    <textarea id="b3_l1" class="linkbox" readonly>https://www.youtube.com/shorts/wratzu7yroA</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b3_t1',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b3_l1',this)">انسخ اللينك</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٣</span><span class="tag">على الزهرة، اليوم أطول من السنة</span></div>
+    <div class="cardtop"><span class="pill">بوست ٣ · يوم 3</span><span class="pill grp">غموض الأرض</span><span class="tag">على الزهرة، اليوم أطول من السنة</span></div>
     <textarea id="b3_t2" readonly rows="3" onclick="this.select()">كوكب جنبنا، والنهار فيه أطول من سنته.
 
 على الزهرة، اليوم الواحد بياخد حوالي ٢٤٣ يوم أرضي (لفة كاملة على نفسها)، والسنة ٢٢٥ يوم (لفة حوالين الشمس). يعني اليوم أطول من السنة.
@@ -175,9 +191,9 @@
 
 لو تعيش يوم واحد على الزهرة، إيه أول حاجة هتخسرها؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">على الزهرة، اليوم أطول من السنة</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/FCdbEq4B0pg</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b3_t2',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b3_l2',this)">انسخ اللينك</button></div>
+    <textarea id="b3_l2" class="linkbox" readonly>https://www.youtube.com/shorts/FCdbEq4B0pg</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b3_t2',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b3_l2',this)">انسخ اللينك</button></div>
   </article></div><div class="grp"><h3>تعلم الإنجليزية للمبتدئين</h3><p class="gmeta">٤٩٣ ألف عضو ، حوالي ١٧٤ بوست في اليوم</p><p class="gnote">أسرع جروب في الأربعة. البوست لازم يعلّم حاجة في سطرين، مش يطلب من الناس تشوف الفيديو.</p><article class="card">
-    <div class="cardtop"><span class="pill">بوست ١</span><span class="tag">كلمة ولا كلمة (7) hear و listen</span></div>
+    <div class="cardtop"><span class="pill">بوست ١ · يوم 1</span><span class="pill grp">تعلم الإنجليزية للمبتدئين</span><span class="tag">كلمة ولا كلمة (7) hear و listen</span></div>
     <textarea id="b4_t0" readonly rows="3" onclick="this.select()">الفرق بين hear و listen مش في الودن، في المجهود.
 
 hear يعني سمعت حاجة من غير ما تقصد، زي I heard a noise outside
@@ -187,9 +203,9 @@ listen يعني ركّزت وانت بتسمع، زي I listened to the podcast
 
 سؤال: لو حد قالك I'm listening، ده معناه إنه سامع ولا إنه بيركّز؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">كلمة ولا كلمة (7) hear و listen</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/rRXB7hxW52E</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b4_t0',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b4_l0',this)">انسخ اللينك</button></div>
+    <textarea id="b4_l0" class="linkbox" readonly>https://www.youtube.com/shorts/rRXB7hxW52E</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b4_t0',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b4_l0',this)">انسخ اللينك</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٢</span><span class="tag">bring و take: الفرق في اتجاه الحركة مش في المعنى</span></div>
+    <div class="cardtop"><span class="pill">بوست ٢ · يوم 2</span><span class="pill grp">تعلم الإنجليزية للمبتدئين</span><span class="tag">bring و take: الفرق في اتجاه الحركة مش في المعنى</span></div>
     <textarea id="b4_t1" readonly rows="3" onclick="this.select()">bring و take الاتنين معناهم «ياخد»، والفرق في الاتجاه.
 
 bring يعني تجيب حاجة ناحية اللي بتكلمه، زي Bring your book to class
@@ -199,9 +215,9 @@ take يعني تاخد حاجة بعيد عن اللي بتكلمه، زي Take 
 
 سؤال: لو صاحبك في البيت وقالك Can you bring me some water، إنت رايح ناحيته ولا بعيد عنه؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">bring و take: الفرق في اتجاه الحركة مش في المعنى</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/R4cNUYeNGGs</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b4_t1',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b4_l1',this)">انسخ اللينك</button></div>
+    <textarea id="b4_l1" class="linkbox" readonly>https://www.youtube.com/shorts/R4cNUYeNGGs</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b4_t1',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b4_l1',this)">انسخ اللينك</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٣</span><span class="tag">كلمة ولا كلمة (1): do ولا make؟ الفرق في سطر واحد</span></div>
+    <div class="cardtop"><span class="pill">بوست ٣ · يوم 3</span><span class="pill grp">تعلم الإنجليزية للمبتدئين</span><span class="tag">كلمة ولا كلمة (1): do ولا make؟ الفرق في سطر واحد</span></div>
     <textarea id="b4_t2" readonly rows="3" onclick="this.select()">do و make الاتنين «يعمل»، والفرق مش في القواعد، في الاستخدام.
 
 do مع الشغل والمهام والروتين، زي do homework و do the dishes
@@ -211,9 +227,9 @@ make مع الحاجة اللي بتطلع من الشغل، زي make a cake و
 
 سؤال: في جملة I made my homework، إيه اللي غلط؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">كلمة ولا كلمة (1): do ولا make؟ الفرق في سطر واحد</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/85Sag_8YFoI</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b4_t2',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b4_l2',this)">انسخ اللينك</button></div>
+    <textarea id="b4_l2" class="linkbox" readonly>https://www.youtube.com/shorts/85Sag_8YFoI</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('b4_t2',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('b4_l2',this)">انسخ اللينك</button></div>
   </article></div></section><section class="batch" id="b3"><h2>دفعة ٣</h2><p class="bnote">أحدث دفعة. ابدأ بيها لو لسه مفتحتش حاجة.</p><div class="grp"><h3>علوم ومعارف</h3><p class="gmeta">٥٤ ألف عضو ، حوالي ٢٧ بوست في اليوم</p><p class="gnote">دفعة ٣. نفس القواعد: سؤال في الآخر، صفر هاشتاج، مفيش كلام اشتراك.</p><article class="card">
-    <div class="cardtop"><span class="pill">بوست ١</span><span class="tag">ليه الحديد بيصدأ أسرع في البحر؟</span></div>
+    <div class="cardtop"><span class="pill">بوست ١ · يوم 4</span><span class="pill grp">علوم ومعارف</span><span class="tag">ليه الحديد بيصدأ أسرع في البحر؟</span></div>
     <textarea id="c1_t0" readonly rows="3" onclick="this.select()">حاجة بتشوفها كل يوم على البحر: الحديد بيصدأ أسرع من اللي في البيت.
 
 الملح مش بياكل الحديد بنفسه. اللي بيحصل إن المية المالحة موصّل كهربائي أحسن من العذب، فخلايا الصدأ الصغيرة بتشتغل أسرع. والأكسجين الذايب بيزيد مع حركة الموج.
@@ -222,9 +238,9 @@ make مع الحاجة اللي بتطلع من الشغل، زي make a cake و
 
 سؤال: لو عايز تحمي حاجة حديد في البحر، هتدهنها ولا هتعزلها كهربائيًا؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">ليه الحديد بيصدأ أسرع في البحر؟</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/EBBZF0YV6Kk</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c1_t0',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c1_l0',this)">انسخ اللينك</button></div>
+    <textarea id="c1_l0" class="linkbox" readonly>https://www.youtube.com/shorts/EBBZF0YV6Kk</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c1_t0',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c1_l0',this)">انسخ اللينك</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٢</span><span class="tag">ليه التلج بيطفو على المية؟ ٩ في المية بتفسّر كل حاجة</span></div>
+    <div class="cardtop"><span class="pill">بوست ٢ · يوم 5</span><span class="pill grp">علوم ومعارف</span><span class="tag">ليه التلج بيطفو على المية؟ ٩ في المية بتفسّر كل حاجة</span></div>
     <textarea id="c1_t1" readonly rows="3" onclick="this.select()">حاجة غريبة في المية: التلج بيطفو عليها، وأي حاجة صلبة تانية بتغرق في نفسها.
 
 السبب إن المية لما بتتجمد بتعمل شبكة بلورية بتاخد مساحة أكبر، فكثافتها بتقل. عشان كده حوالي ٩ في المية من التلج بيبقى فوق السطح.
@@ -233,9 +249,9 @@ make مع الحاجة اللي بتطلع من الشغل، زي make a cake و
 
 سؤال: إيه اللي كان هيحصل للبحيرات في الشتا لو التلج كان أثقل من المية؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">ليه التلج بيطفو على المية؟ ٩ في المية بتفسّر كل حاجة</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/mXPetUMbyIc</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c1_t1',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c1_l1',this)">انسخ اللينك</button></div>
+    <textarea id="c1_l1" class="linkbox" readonly>https://www.youtube.com/shorts/mXPetUMbyIc</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c1_t1',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c1_l1',this)">انسخ اللينك</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٣</span><span class="tag">المخ بينضف نفسه وإنت نايم</span></div>
+    <div class="cardtop"><span class="pill">بوست ٣ · يوم 6</span><span class="pill grp">علوم ومعارف</span><span class="tag">المخ بينضف نفسه وإنت نايم</span></div>
     <textarea id="c1_t2" readonly rows="3" onclick="this.select()">مخك بيشتغل وهو نايم، بس مش على اللي إنت فاكره.
 
 في النوم العميق، فيه سائل بيمشي في المسافات بين الخلايا ويغسل مخلفات اليوم. العملية دي مرتبطة بالنوم العميق تحديدًا، وبتقل لما تنام قليل.
@@ -244,9 +260,9 @@ make مع الحاجة اللي بتطلع من الشغل، زي make a cake و
 
 سؤال: إيه اللي بيحصل في جسمك في الأسبوع اللي بتنام فيه قليل؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">المخ بينضف نفسه وإنت نايم</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/tA6Y2Q-Tw_A</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c1_t2',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c1_l2',this)">انسخ اللينك</button></div>
+    <textarea id="c1_l2" class="linkbox" readonly>https://www.youtube.com/shorts/tA6Y2Q-Tw_A</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c1_t2',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c1_l2',this)">انسخ اللينك</button></div>
   </article></div><div class="grp"><h3>الآثار في حضارة أجدادنا</h3><p class="gmeta">٥١١ ألف عضو</p><p class="gnote">نص بس، مفيش ميديا ومفيش لينك. معلومات متحققة من مصادر مستقلة.</p><article class="card">
-    <div class="cardtop"><span class="pill">بوست ١</span><span class="tag">نصي، بدون ميديا</span></div>
+    <div class="cardtop"><span class="pill">بوست ١ · يوم 4</span><span class="pill grp">الآثار في حضارة أجدادنا</span><span class="tag">نصي، بدون ميديا</span></div>
     <textarea id="c2_t0" readonly rows="3" onclick="this.select()">الكرنك مش معبد. الكرنك مشروع عمره أكتر من ٢٠٠٠ سنة.
 
 كل ملك زاد فيه: قاعة، أو بوابة، أو مسلة، أو صرح. اللي بتشوفه النهاردة مش تصميم واحد اترسم مرة، ده طبقات من قرارات ملوك متتابعين، كل واحد بيبني على اللي قبله وبيغيّر في وش المكان.
@@ -257,7 +273,7 @@ make مع الحاجة اللي بتطلع من الشغل، زي make a cake و
     <div class="meta"><div class="metarow"><span class="k">الميديا</span><span class="v">مفيش. بوست نصي بالكامل.</span></div></div>
     <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c2_t0',this)">انسخ النص</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٢</span><span class="tag">نصي، بدون ميديا</span></div>
+    <div class="cardtop"><span class="pill">بوست ٢ · يوم 5</span><span class="pill grp">الآثار في حضارة أجدادنا</span><span class="tag">نصي، بدون ميديا</span></div>
     <textarea id="c2_t1" readonly rows="3" onclick="this.select()">المصريين سابوا الأهرامات وراحوا يدفنوا في وادي.
 
 وادي الملوك فيه أكتر من ٦٠ مقبرة، معظمها لملوك الدولة الحديثة. سابوا الهرم لأنه كان بيقول للناس «الحق هنا»، والوادي كان بيخفي.
@@ -268,7 +284,7 @@ make مع الحاجة اللي بتطلع من الشغل، زي make a cake و
     <div class="meta"><div class="metarow"><span class="k">الميديا</span><span class="v">مفيش. بوست نصي بالكامل.</span></div></div>
     <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c2_t1',this)">انسخ النص</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٣</span><span class="tag">نصي، بدون ميديا</span></div>
+    <div class="cardtop"><span class="pill">بوست ٣ · يوم 6</span><span class="pill grp">الآثار في حضارة أجدادنا</span><span class="tag">نصي، بدون ميديا</span></div>
     <textarea id="c2_t2" readonly rows="3" onclick="this.select()">فيه ملكة مصرية حكمت، وبعدها حاولوا يمسحوا اسمها من الحجر.
 
 حتشبسوت من الأسرة الـ١٨، بنت معبد الدير البحري على وش جبل، بمدرجات ومسارات طويلة. وفي عهدها اتبعت رحلة تجارية للبلاد اللي بنسميها النهاردة الصومال، ورجعت ببخور وحيوانات غريبة.
@@ -279,7 +295,7 @@ make مع الحاجة اللي بتطلع من الشغل، زي make a cake و
     <div class="meta"><div class="metarow"><span class="k">الميديا</span><span class="v">مفيش. بوست نصي بالكامل.</span></div></div>
     <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c2_t2',this)">انسخ النص</button></div>
   </article></div><div class="grp"><h3>غموض الأرض</h3><p class="gmeta">٦٧ ألف عضو ، حوالي ٥٣ بوست في اليوم</p><p class="gnote">جروب سريع. انشره وقت ما تكون فاضي ترد على الكومنتات أول ساعة.</p><article class="card">
-    <div class="cardtop"><span class="pill">بوست ١</span><span class="tag">إزاي نعرف إن اليوم كان ٣٧٢ يوم من ٧٠ مليون سنة؟ الأصداف سجلت الرقم</span></div>
+    <div class="cardtop"><span class="pill">بوست ١ · يوم 4</span><span class="pill grp">غموض الأرض</span><span class="tag">إزاي نعرف إن اليوم كان ٣٧٢ يوم من ٧٠ مليون سنة؟ الأصداف سجلت الرقم</span></div>
     <textarea id="c3_t0" readonly rows="3" onclick="this.select()">فيه حاجة في الصخور بتقول إن السنة كانت أطول.
 
 الأصداف البحرية بتبني طبقات يومية، ولما بتتحفر بتسيب سجل. عدّوا الطبقات في حفريات قديمة ولقوا عدد أيام أكتر في السنة، لأن الأرض كانت بتلف أسرع والقمر كان أقرب.
@@ -288,9 +304,9 @@ make مع الحاجة اللي بتطلع من الشغل، زي make a cake و
 
 سؤال: لو اليوم كان ٢٢ ساعة، إيه أول حاجة كانت هتتغير في حياتك؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">إزاي نعرف إن اليوم كان ٣٧٢ يوم من ٧٠ مليون سنة؟ الأصداف سجلت الرقم</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/NsGduSVQv_0</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c3_t0',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c3_l0',this)">انسخ اللينك</button></div>
+    <textarea id="c3_l0" class="linkbox" readonly>https://www.youtube.com/shorts/NsGduSVQv_0</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c3_t0',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c3_l0',this)">انسخ اللينك</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٢</span><span class="tag">الثانية مش جزء ثابت من اليوم: كانت ١ من ٨٦٤٠٠ وبقت ذرة سيزيوم</span></div>
+    <div class="cardtop"><span class="pill">بوست ٢ · يوم 5</span><span class="pill grp">غموض الأرض</span><span class="tag">الثانية مش جزء ثابت من اليوم: كانت ١ من ٨٦٤٠٠ وبقت ذرة سيزيوم</span></div>
     <textarea id="c3_t1" readonly rows="3" onclick="this.select()">الثانية اللي في ساعتك مش جزء طبيعي من اليوم، هي تعريف اتفق عليه البشر.
 
 زمان كانت الثانية جزء من ٨٦٤٠٠ جزء من اليوم. وبعدين الساعات الذرية بقت أدق من دوران الأرض، فاتعرّفت الثانية من جديد على ذبذبة ذرة السيزيوم.
@@ -299,9 +315,9 @@ make مع الحاجة اللي بتطلع من الشغل، زي make a cake و
 
 سؤال: لو الأرض بطّأت أكتر، إحنا هنعمل إيه؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">الثانية مش جزء ثابت من اليوم: كانت ١ من ٨٦٤٠٠ وبقت ذرة سيزيوم</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/F6VlIZPYgm4</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c3_t1',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c3_l1',this)">انسخ اللينك</button></div>
+    <textarea id="c3_l1" class="linkbox" readonly>https://www.youtube.com/shorts/F6VlIZPYgm4</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c3_t1',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c3_l1',this)">انسخ اللينك</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٣</span><span class="tag">أنتاركتيكا صحرا متجمدة</span></div>
+    <div class="cardtop"><span class="pill">بوست ٣ · يوم 6</span><span class="pill grp">غموض الأرض</span><span class="tag">أنتاركتيكا صحرا متجمدة</span></div>
     <textarea id="c3_t2" readonly rows="3" onclick="this.select()">أنتاركتيكا أكبر صحرا في العالم، ومع ذلك مغطاة بالتلج.
 
 التعريف العلمي للصحرا مش «رمل»، هو «مطر قليل». والقارة دي بتنزل عليها أمطار أقل من الصحرا الكبرى.
@@ -310,9 +326,9 @@ make مع الحاجة اللي بتطلع من الشغل، زي make a cake و
 
 سؤال: لو التلج ده ساح، هيطلع منه إيه؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">أنتاركتيكا صحرا متجمدة</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/vayKBlb8A5U</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c3_t2',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c3_l2',this)">انسخ اللينك</button></div>
+    <textarea id="c3_l2" class="linkbox" readonly>https://www.youtube.com/shorts/vayKBlb8A5U</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c3_t2',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c3_l2',this)">انسخ اللينك</button></div>
   </article></div><div class="grp"><h3>تعلم الإنجليزية للمبتدئين</h3><p class="gmeta">٤٩٣ ألف عضو ، حوالي ١٧٤ بوست في اليوم</p><p class="gnote">أسرع جروب في الأربعة. البوست لازم يعلّم حاجة في سطرين.</p><article class="card">
-    <div class="cardtop"><span class="pill">بوست ١</span><span class="tag">كلمة ولا كلمة (2): Say وTell وSpeak — الفرق في 60 ثانية</span></div>
+    <div class="cardtop"><span class="pill">بوست ١ · يوم 4</span><span class="pill grp">تعلم الإنجليزية للمبتدئين</span><span class="tag">كلمة ولا كلمة (2): Say وTell وSpeak — الفرق في 60 ثانية</span></div>
     <textarea id="c4_t0" readonly rows="3" onclick="this.select()">say و tell و speak، التلاتة «يقول»، والفرق في اللي بييجي بعدهم.
 
 say مش محتاجة شخص بعدها، زي He said hello
@@ -323,9 +339,9 @@ speak عن اللغة أو الموقف الرسمي، زي He speaks Arabic
 
 سؤال: في جملة She said me the truth، إيه الغلط؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">كلمة ولا كلمة (2): Say وTell وSpeak — الفرق في 60 ثانية</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/9L2Im-9had4</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c4_t0',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c4_l0',this)">انسخ اللينك</button></div>
+    <textarea id="c4_l0" class="linkbox" readonly>https://www.youtube.com/shorts/9L2Im-9had4</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c4_t0',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c4_l0',this)">انسخ اللينك</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٢</span><span class="tag">كلمة ولا كلمة (3): الفرق بين wish و hope في الإنجليزي</span></div>
+    <div class="cardtop"><span class="pill">بوست ٢ · يوم 5</span><span class="pill grp">تعلم الإنجليزية للمبتدئين</span><span class="tag">كلمة ولا كلمة (3): الفرق بين wish و hope في الإنجليزي</span></div>
     <textarea id="c4_t1" readonly rows="3" onclick="this.select()">wish و hope، الاتنين «أتمنى»، والفرق في الاحتمال.
 
 hope لحاجة ممكن تحصل، زي I hope you pass
@@ -335,9 +351,9 @@ wish لحاجة مستحيلة أو مش موجودة، زي I wish I could fly
 
 سؤال: لو بتتمنى حاجة ممكن تحصل بكرة، هتستخدم أنهي واحدة؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">كلمة ولا كلمة (3): الفرق بين wish و hope في الإنجليزي</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/JbT1tHEj8yk</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c4_t1',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c4_l1',this)">انسخ اللينك</button></div>
+    <textarea id="c4_l1" class="linkbox" readonly>https://www.youtube.com/shorts/JbT1tHEj8yk</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c4_t1',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c4_l1',this)">انسخ اللينك</button></div>
   </article><article class="card">
-    <div class="cardtop"><span class="pill">بوست ٣</span><span class="tag">الشادوينج: طريقة تدرّب نطقك بالإنجليزي خطوة بخطوة</span></div>
+    <div class="cardtop"><span class="pill">بوست ٣ · يوم 6</span><span class="pill grp">تعلم الإنجليزية للمبتدئين</span><span class="tag">الشادوينج: طريقة تدرّب نطقك بالإنجليزي خطوة بخطوة</span></div>
     <textarea id="c4_t2" readonly rows="3" onclick="this.select()">أسرع طريقة تحسّن نطقك مش حفظ قواعد، هي الشادوينج.
 
 تسمع جملة قصيرة، وتعيدها في نفس اللحظة بصوت عالي، بنفس السرعة والنغمة. مش بتترجم، بتقلّد.
@@ -346,7 +362,7 @@ wish لحاجة مستحيلة أو مش موجودة، زي I wish I could fly
 
 سؤال: لو جربت ٥ دقايق شادوينج كل يوم لمدة أسبوع، إيه أول حاجة هتلاحظها؟</textarea>
     <div class="meta"><div class="metarow"><span class="k">الفيديو اللي ترفقه</span><span class="v">الشادوينج: طريقة تدرّب نطقك بالإنجليزي خطوة بخطوة</span></div><div class="metarow"><span class="k">اللينك</span><span class="v ltr">https://www.youtube.com/shorts/JeWr4DEFnqs</span></div></div>
-    <div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c4_t2',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c4_l2',this)">انسخ اللينك</button></div>
+    <textarea id="c4_l2" class="linkbox" readonly>https://www.youtube.com/shorts/JeWr4DEFnqs</textarea><div class="btns"><button class="btn primary" data-label="انسخ النص" onclick="copyIt('c4_t2',this)">انسخ النص</button><button class="btn ghost" data-label="انسخ اللينك" onclick="copyIt('c4_l2',this)">انسخ اللينك</button></div>
   </article></div></section>
 <footer>
   <h2>نسخة نصية كاملة</h2>
@@ -653,6 +669,5 @@ window.addEventListener('resize', function(){
   for(var i=0;i<ts.length;i++){ fit(ts[i]); }
 });
 </script>
-<script data-goatcounter="https://alasrkol-daqiqa.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
